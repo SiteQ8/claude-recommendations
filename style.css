@@ -22,7 +22,7 @@ a:hover{text-decoration:underline}
 .topnav a:hover{color:var(--accent);text-decoration:none}
 
 /* generic prose */
-.prose{padding:48px 0 24px}
+.prose{padding-top:48px;padding-bottom:24px}
 h1{font-family:var(--serif);font-weight:600;font-size:40px;line-height:1.14;letter-spacing:-.6px;margin-bottom:6px}
 .lede{color:var(--ink-soft);font-size:19px;margin:18px 0 8px}
 .byline{color:var(--muted);font-size:14px;font-family:var(--sans);margin-bottom:30px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
