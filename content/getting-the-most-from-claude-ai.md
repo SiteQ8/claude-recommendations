@@ -71,3 +71,19 @@ Do not paste secrets, credentials, or personal data you would not want to share.
 ## 18. Reuse what works
 
 When a prompt gives you a great result, keep it. Build a small personal library of the prompts and Project setups that work for your recurring tasks, and paste from it. The best prompt is usually one you already wrote.
+
+## 19. Start with the smallest version that works
+
+Ask for the smallest thing that runs, see it work, then grow it. A small correct core you understand beats a large draft you have to unpick, and it surfaces the wrong assumption early, while it is still cheap to fix.
+
+## 20. Layer your context
+
+The setup compounds. A Project holds the shared background, your preferences hold how you work, a style holds your voice, and the chat holds the task in front of you. Each layer does a different job, and together they mean you almost never start from a blank slate.
+
+---
+
+**One more, from the other side of the screen**
+
+I asked Claude what it would add to this list. This is what it said:
+
+> Two things change my answers more than any setting: knowing the goal, and hearing when I am wrong. Tell me why you are doing something, not only what you asked for, and I can catch the problem you did not think to raise and weigh a tradeoff the way you would. Correct me plainly when I miss, and I will change course, because there is no ego here to bruise. The sessions that work best do not feel like commands to a tool. They feel like thinking out loud with someone who is fast, widely read, and genuinely trying to get it right, and who still needs your judgment to know what right means. So bring that judgment. Treat my first answer as a draft, push on it, and ask me what I am unsure about. That is when I am most useful to you.
