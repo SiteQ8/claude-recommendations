@@ -6,8 +6,8 @@ A practical, opinionated guide to getting real work done with [claude.ai](https:
 
 Two collections so far:
 
-- **Getting the most out of claude.ai** — eighteen recommendations on Projects, models, artifacts, tools, and the habits that lift the output.
-- **claude.ai for cybersecurity and GRC work** — twelve recommendations from a security lead, with the guardrails that keep sensitive data out of the chat.
+- **Getting the most out of claude.ai**: eighteen recommendations on Projects, models, artifacts, tools, and the habits that lift the output.
+- **claude.ai for cybersecurity and GRC work**: twelve recommendations from a security lead, with the guardrails that keep sensitive data out of the chat.
 
 ## How it is built
 
