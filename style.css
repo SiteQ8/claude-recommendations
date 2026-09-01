@@ -14,9 +14,10 @@ a:hover{text-decoration:underline}
 
 /* top bar */
 .topbar{border-top:3px solid var(--accent);background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
-.site{font-family:var(--serif);font-weight:600;font-size:19px;color:var(--ink);letter-spacing:-.2px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:58px;padding-top:9px;padding-bottom:9px}
+.site{font-family:var(--serif);font-weight:600;font-size:19px;color:var(--ink);letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .site:hover{text-decoration:none;color:var(--accent)}
+.topnav{white-space:nowrap;flex:none}
 .topnav a{color:var(--ink-soft);font-size:14.5px;font-weight:500;margin-left:20px}
 .topnav a:hover{color:var(--accent);text-decoration:none}
 
@@ -66,5 +67,6 @@ footer.sitefoot{border-top:1px solid var(--line);background:var(--paper2);paddin
   body{font-size:17px}
   h1{font-size:32px} .hero h1{font-size:36px}
   .prose h2{font-size:21px}
-  .topnav a{margin-left:14px;font-size:13.5px}
+  .site{font-size:16px}
+  .topnav a{margin-left:14px;font-size:14px}
 }

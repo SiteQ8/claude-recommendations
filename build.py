@@ -77,7 +77,7 @@ def build_page(page):
     canonical = "https://siteq8.github.io/claude-recommendations/content/" + page["slug"] + ".html"
     edit = "https://github.com/" + REPO + "/edit/main/content/" + page["file"]
     out = head(page["title"], page["desc"], "../style.css", canonical)
-    out += topbar("../", [("All recommendations", "../"), ("GitHub", "https://github.com/" + REPO)])
+    out += topbar("../", [("GitHub", "https://github.com/" + REPO)])
     out += '<main class="wrap prose">\n'
     out += "<h1>" + esc(page["title"]) + "</h1>\n"
     out += ('<div class="byline">By <a href="https://github.com/SiteQ8">' + esc(AUTHOR)
