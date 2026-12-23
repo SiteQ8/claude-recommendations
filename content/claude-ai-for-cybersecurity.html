@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>claude.ai for cybersecurity and GRC work</title>
+<meta name="description" content="Twelve recommendations from a security lead: framework Projects, policy drafting and review, threat modeling, detection logic, and the guardrails that keep sensitive data out of the chat.">
+<meta property="og:title" content="claude.ai for cybersecurity and GRC work">
+<meta property="og:description" content="Twelve recommendations from a security lead: framework Projects, policy drafting and review, threat modeling, detection logic, and the guardrails that keep sensitive data out of the chat.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><a class="site" href="../">claude.ai recommendations</a><nav class="topnav"><a href="https://github.com/SiteQ8/claude-recommendations">GitHub</a></nav></div></div>
+<main class="wrap prose">
+<h1>claude.ai for cybersecurity and GRC work</h1>
+<div class="byline">By <a href="https://github.com/SiteQ8">Ali AlEnezi</a><span class="dot"></span>12 recommendations<span class="dot"></span><a href="../">more collections</a></div>
+<p>I lead security at a financial institution and build open source security tools in my spare time. Here is how I actually use claude.ai in that work, and the guardrails I keep around it. Security work rewards speed and breadth, and it punishes a careless paste, so both halves of this list matter.</p>
+<h2><span class="n">1.</span> Build a Project per framework</h2>
+<p>Make a Project for each standard you work against, CBK CORF, ISO 27001, PCI DSS, NCA ECC, and upload the control catalog and your own policies into it. Then every gap analysis, question, or mapping happens with the real controls already in context.</p>
+<h2><span class="n">2.</span> Draft policy, then review it against the standard</h2>
+<p>Ask Claude to draft a policy from your requirements, then in a separate pass ask it to check that draft against the specific controls it has to satisfy and list what is missing. The review pass reliably catches more than the drafting pass did.</p>
+<h2><span class="n">3.</span> Crosswalk frameworks</h2>
+<p>Give Claude two control sets and ask for the mapping between them with the gaps called out. It turns a week of spreadsheet work into a first draft you refine, for mappings like NCA ECC to NIST CSF, or CIS Controls to ISO 27001.</p>
+<h2><span class="n">4.</span> Model threats before you build</h2>
+<p>Describe a system as trust zones, components, and data flows, and ask for a STRIDE threat model. It is a fast way to get a structured first pass at what could go wrong, which you then sharpen with your own judgment and knowledge of the environment.</p>
+<h2><span class="n">5.</span> Write detection logic</h2>
+<p>Give Claude the behavior you want to catch and ask for the query: KQL for Sentinel, SPL for Splunk, a Sigma rule, or a YARA signature. Then test it against real data before you trust it, because a rule that looks right and matches nothing is worse than no rule.</p>
+<h2><span class="n">6.</span> Triage, but sanitize first</h2>
+<p>Claude is good at reading a log excerpt or an alert and explaining what it points to. Strip the real hostnames, addresses, and identifiers first, or swap in placeholders. Give it the pattern to reason about, not your live telemetry.</p>
+<h2><span class="n">7.</span> Never paste secrets or regulated data</h2>
+<p>No credentials, keys, tokens, customer records, or anything covered by a regulation you answer to. If a task appears to need them, it does not. Describe the shape of the data and hand it synthetic samples instead.</p>
+<h2><span class="n">8.</span> Turn findings into an action plan</h2>
+<p>Paste a scanner output or an assessment result and ask Claude to group it, rank it by risk, and propose an order to fix in. That is the difference between a flat list of findings and a plan a team can actually work through.</p>
+<h2><span class="n">9.</span> Prepare tabletop exercises</h2>
+<p>Ask for a realistic incident scenario for your sector, with injects and discussion questions. It is a quick way to build a drill for ransomware, a third party breach, or a cloud misconfiguration, tuned to how your organization actually runs.</p>
+<h2><span class="n">10.</span> Explain risk to the board</h2>
+<p>Ask Claude to rewrite a technical finding as a short brief for a non technical audience, with the business impact and the decision you need from them. Leadership responds to a clear ask and a clear consequence, not to a CVE number.</p>
+<h2><span class="n">11.</span> Keep a human in the loop</h2>
+<p>Everything Claude produces for security work is a draft for a qualified person to check. Use it to move faster and to cover more ground, not to replace the review, the testing, or the accountability that has to sit with a person.</p>
+<h2><span class="n">12.</span> Build tools, not just answers</h2>
+<p>When you catch yourself doing the same analysis by hand, ask Claude to help you build a small tool for it instead. A good number of the open source security tools I have shipped started as a claude.ai conversation about a task I was tired of repeating.</p>
+<div class="pagefoot"><div class="row"><span class="grow">These are recommendations, not rules. Take what fits your work and leave the rest.</span></div><div class="row" style="margin-top:12px"><a href="../">&larr; All recommendations</a><span class="dot" style="background:var(--line2);width:3px;height:3px;border-radius:50%"></span><a href="https://github.com/SiteQ8/claude-recommendations/edit/main/content/claude-ai-for-cybersecurity.md">Improve this page</a></div></div>
+</main>
+<footer class="sitefoot"><div class="wrap"><span>Open source. <a href="https://github.com/SiteQ8/claude-recommendations">Contribute on GitHub</a>.</span><span>By <a href="https://github.com/SiteQ8">Ali AlEnezi</a> &middot; <a href="https://3li.info">3li.info</a></span></div></footer>
+</body></html>
